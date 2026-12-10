@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download the latest Device Pilot
+    url: https://github.com/devicepilotapp/devicepilot/releases/latest
+    about: Before reporting a bug, check that it still happens in the latest release
+  - name: Device Pilot website
+    url: https://devicepilot.io
+    about: What the app does, and how to get started

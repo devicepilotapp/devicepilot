@@ -1,0 +1,117 @@
+name: Bug Report
+description: You're having technical issues 🐞
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please check that it still happens in the [latest release](https://github.com/devicepilotapp/devicepilot/releases/latest).
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the bug?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which device, which screen or feature
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current behavior
+      description: What went wrong? Add a screenshot or a screen recording if it helps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Device kind
+      multiple: true
+      options:
+        - Real device
+        - Android emulator
+        - iOS simulator
+        - Device shared from another Mac
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model and OS version
+      placeholder: e.g. Pixel 10 Pro, Android 16 / iPhone 17, iOS 26
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options:
+        - USB cable
+        - ADB over Wi-Fi
+        - Not applicable (emulator / simulator)
+  - type: input
+    id: app-version
+    attributes:
+      label: Device Pilot version
+      placeholder: e.g. 0.0.1
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS Tahoe 26.2
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple Silicon
+        - Intel
+    validations:
+      required: true
+  - type: input
+    id: adb-version
+    attributes:
+      label: ADB version (Android only)
+      description: Shown in the ADB menu on the Connect device page
+      placeholder: e.g. ADB v1.0.41
+  - type: input
+    id: xcode-version
+    attributes:
+      label: Xcode version (iOS simulators only)
+      placeholder: e.g. Xcode 26.2
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Optional. The app's logs are in its data folder, under logs/ (app.log, ios-avf.log, recording.log, ios-tunnel.log)
+      render: text

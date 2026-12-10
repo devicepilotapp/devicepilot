@@ -1,0 +1,16 @@
+name: Question
+description: Ask a question ❓
+labels: ["question"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What do you need help with?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Optional. What you already tried, and the device and Device Pilot version you use
