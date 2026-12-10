@@ -10,7 +10,7 @@ labels: 'enhancement'
 
 ## Why this feature/change is important?
 
-<!-- Explain why DevicePilot needs this feature/change, and what you do today instead -->
+<!-- Explain why Device Pilot needs this feature/change, and what you do today instead -->
 
 ## Platform
 

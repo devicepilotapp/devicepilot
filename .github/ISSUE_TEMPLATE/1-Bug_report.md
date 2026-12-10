@@ -33,8 +33,8 @@ labels: 'bug'
 
 ## Environment
 
-- App version: e.g DevicePilot 0.1.0 (1)
+- App version: e.g Device Pilot 0.0.1
 - macOS version: e.g macOS Tahoe 26.2
 - Mac: e.g Apple Silicon / Intel
-- ADB version: e.g ADB v1.0.41 (shown in the ADB menu on the Welcome page)
+- ADB version: e.g ADB v1.0.41 (shown in the ADB menu on the Connect device page)
 - Xcode version (iOS simulators only): e.g Xcode 26.2
